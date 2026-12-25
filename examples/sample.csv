@@ -1,0 +1,34 @@
+Task ID,Task Name,Status,Assignee,Priority,Start Date,Due Date,Date Created,Date Updated,Date Closed,List,Folder,Space,Tags,Time Estimate,Time Spent,Parent ID,URL
+1001,Build homepage,in progress,Ana Ruiz,normal,2026-12-01,2026-12-10,2026-12-01,2026-12-22,,Website Relaunch,Marketing,Company,web,4h,1h,,https://app.clickup.com/t/1001
+1001,Copy of homepage task,to do,Ana Ruiz,normal,,2027-01-10,2026-12-02,2026-12-22,,Website Relaunch,Marketing,Company,web,4h,1h,,https://app.clickup.com/t/1001
+1002,Fix checkout bug,in progress,Ana Ruiz,urgent,,2026-12-05,2026-11-25,2026-12-18,,Website Relaunch,Marketing,Company,bug,4h,1h,,https://app.clickup.com/t/1002
+1003,Migrate product data,to do,Ana Ruiz,normal,,2026-11-20,2026-11-01,2026-11-15,,Website Relaunch,Marketing,Company,data,4h,10h,,https://app.clickup.com/t/1003
+1004,Redesign footer,to do,Ana Ruiz,normal,,2026-10-01,2026-09-01,2026-12-22,,Website Relaunch,Marketing,Company,design,4h,1h,,https://app.clickup.com/t/1004
+1005,Write help articles,in progress,Sara Kim,normal,,2026-12-12,2026-12-01,2026-12-22,,Website Relaunch,Marketing,Company,docs,4h,1h,,https://app.clickup.com/t/1005
+1006,Import customer list,in progress,Sara Kim,normal,,2026-12-08,2026-12-01,2026-12-22,,Website Relaunch,Marketing,Company,data,4h,1h,,https://app.clickup.com/t/1006
+1007,Plan launch webinar,to do,,,,,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,marketing,4h,1h,,https://app.clickup.com/t/1007
+1008,,to do,Tom Reed,normal,,2027-01-10,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,web,4h,1h,,https://app.clickup.com/t/1008
+,File expense report,to do,Sara Kim,normal,,2027-01-10,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,web,4h,1h,,https://app.clickup.com/t/1009
+1010,Audit SEO titles,to do,Maya Chen,normal,,not-a-date,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,seo,4h,1h,,https://app.clickup.com/t/1010
+1011,Prepare board deck,to do,Maya Chen,normal,,2027-01-15,2027-01-05,2027-01-06,,Website Relaunch,Marketing,Company,ops,4h,1h,,https://app.clickup.com/t/1011
+1012,Renew SSL certificate,to do,Tom Reed,normal,2027-01-20,2027-01-10,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,infra,4h,1h,,https://app.clickup.com/t/1012
+1013,Update onboarding guide,to do,Sara Kim,normal,,2027-01-12,2026-12-15,2026-12-10,,Website Relaunch,Marketing,Company,docs,4h,1h,,https://app.clickup.com/t/1013
+1014,Close vendor account,closed,Maya Chen,normal,,2027-02-01,2026-12-01,2026-12-20,2026-12-20,Website Relaunch,Marketing,Company,ops,3h,0h,,https://app.clickup.com/t/1014
+1015,Draft hiring plan,closed,Ana Ruiz,normal,,2026-12-20,2026-12-01,2026-12-18,,Website Relaunch,Marketing,Company,hiring,2h,2h,,https://app.clickup.com/t/1015
+1016,Launch beta program,,Tom Reed,normal,,2027-01-18,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,product,4h,1h,,https://app.clickup.com/t/1016
+1017,Run load test,in progress,Tom Reed,normal,,2027-01-08,2026-12-10,2026-12-22,2026-12-20,Website Relaunch,Marketing,Company,infra,4h,1h,,https://app.clickup.com/t/1017
+1018,Polish onboarding screen,to do,Sara Kim,normal,,2027-01-09,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,design,4h,1h,9999,https://app.clickup.com/t/1018
+1019,Write release notes,closed,Ana Ruiz,normal,,2026-12-18,2026-12-05,2026-12-18,2026-12-18,Website Relaunch,Marketing,Company,docs,2h,1h,,https://app.clickup.com/t/1019
+1020,Screenshot release notes,to do,Sara Kim,normal,,2027-01-06,2026-12-12,2026-12-22,,Website Relaunch,Marketing,Company,docs,4h,1h,1019,https://app.clickup.com/t/1020
+1021,Self referencing task,to do,Tom Reed,normal,,2027-01-10,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,web,4h,1h,1021,https://app.clickup.com/t/1021
+1022,Fix login redirect,to do,Ana Ruiz,normal,,2027-01-10,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,bug,4h,1h,,https://app.clickup.com/t/1022
+1023,Fix login redirect,to do,Sara Kim,normal,,2027-01-11,2026-12-11,2026-12-22,,Website Relaunch,Marketing,Company,Bug,4h,1h,,https://app.clickup.com/t/1023
+1024,Check analytics tags,to do,Maya Chen,whenever,,2027-01-13,2026-12-10,2026-12-22,,,Marketing,,data,4h,1h,,app.clickup.com/t/1024
+1025,Reconcile invoices,to do,Maya Chen,normal,,2027-01-14,,2026-12-22,,Website Relaunch,Marketing,Company,finance,soon,2h,,https://app.clickup.com/t/1025
+1026,Prepare tax summary,to do,Tom Reed,normal,,2027-01-15,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,finance,,3h,,https://app.clickup.com/t/1026
+1027,Refresh pricing page,to do,Ana Ruiz,high,,2027-01-07,2026-12-01,2026-12-12,,Website Relaunch,Marketing,Company,copy,4h,6h,,https://app.clickup.com/t/1027
+1028,Archive old campaigns,closed,Sara Kim,normal,2026-12-10,2026-12-20,2026-12-05,2026-12-08,2026-12-08,Website Relaunch,Marketing,Company,marketing,2h,2h,,https://app.clickup.com/t/1028
+1029,Backfill order data,closed,Tom Reed,normal,,2026-12-01,2026-12-10,2026-12-12,2026-12-05,Website Relaunch,Marketing,Company,data,2h,2h,,https://app.clickup.com/t/1029
+1030,Plan team offsite,to do,Maya Chen,normal,,2026-12-01,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,planning,4h,1h,,https://app.clickup.com/t/1030
+1031,Review support macros,in review,Ana Ruiz,normal,,2027-01-16,2026-12-15,2026-12-23,,Website Relaunch,Marketing,Company,support,4h,1h,,https://app.clickup.com/t/1031
+1032,Broken row,to do

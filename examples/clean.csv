@@ -1,0 +1,11 @@
+Task ID,Task Name,Status,Assignee,Priority,Start Date,Due Date,Date Created,Date Updated,Date Closed,List,Folder,Space,Tags,Time Estimate,Time Spent,Parent ID,URL
+2001,Design homepage hero,in progress,Ana Ruiz,high,2026-12-05,2027-01-10,2026-12-01,2026-12-22,,Website Relaunch,Marketing,Company,design,8h,3h,,https://app.clickup.com/t/2001
+2002,Write homepage copy,to do,Sara Kim,normal,,2027-01-12,2026-12-02,2026-12-23,,Website Relaunch,Marketing,Company,copy,4h,0h,,https://app.clickup.com/t/2002
+2003,Homepage hero illustration,to do,Tom Reed,normal,,2027-01-08,2026-12-03,2026-12-21,,Website Relaunch,Marketing,Company,design,4h,1h,2001,https://app.clickup.com/t/2003
+2004,Set up staging site,closed,Maya Chen,normal,2026-11-20,2026-12-12,2026-11-20,2026-12-10,2026-12-10,Website Relaunch,Marketing,Company,infra,6h,5h,,https://app.clickup.com/t/2004
+2005,Fix checkout bug,in progress,Ana Ruiz,urgent,,2026-12-30,2026-12-18,2026-12-24,,Website Relaunch,Marketing,Company,bug,4h,2h,,https://app.clickup.com/t/2005
+2006,Review pricing page,in review,Sara Kim,normal,,2027-01-05,2026-12-12,2026-12-23,,Website Relaunch,Marketing,Company,copy,4h,1h,,https://app.clickup.com/t/2006
+2007,Archive old blog posts,complete,Tom Reed,normal,,2026-12-15,2026-12-01,2026-12-14,2026-12-14,Website Relaunch,Marketing,Company,content,2h,2h,,https://app.clickup.com/t/2007
+2008,Plan January campaign,to do,Maya Chen,low,,2027-01-20,2026-12-15,2026-12-22,,Website Relaunch,Marketing,Company,marketing,3h,0h,,https://app.clickup.com/t/2008
+2009,Update help center links,in progress,Ana Ruiz,normal,,2027-01-06,2026-12-14,2026-12-23,,Website Relaunch,Marketing,Company,docs,4h,1h,,https://app.clickup.com/t/2009
+2010,Test mobile navigation,to do,Sara Kim,high,,2027-01-09,2026-12-16,2026-12-24,,Website Relaunch,Marketing,Company,mobile,4h,1h,2001,https://app.clickup.com/t/2010

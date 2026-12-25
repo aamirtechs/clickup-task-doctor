@@ -1,0 +1,13 @@
+Task ID,Task Name,Status,Assignee,Priority,Start Date,Due Date,Date Created,Date Updated,Date Closed,List,Folder,Space,Tags,Time Estimate,Time Spent,Parent ID,URL
+3001,Refresh help center,in progress,Ana Ruiz,normal,,2027-01-15,2026-08-01,2026-11-01,,Website Relaunch,Marketing,Company,docs,4h,1h,,https://app.clickup.com/t/3001
+3002,Triage support inbox,to do,,normal,,2027-01-05,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,support,4h,1h,,https://app.clickup.com/t/3002
+3003,Plan team offsite,to do,Sara Kim,normal,,,,2026-12-22,,Website Relaunch,Marketing,Company,planning,4h,1h,,https://app.clickup.com/t/3003
+3004,Write launch post,to do,Sara Kim,,,2027-01-10,2026-12-08,2026-12-22,,Website Relaunch,Marketing,Company,copy,4h,1h,,https://app.clickup.com/t/3004
+3005,Write launch post,to do,Tom Reed,normal,,2027-01-11,2026-12-09,2026-12-22,,Website Relaunch,Marketing,Company,copy,4h,1h,,https://app.clickup.com/t/3005
+3006,Fix footer links,in progress,Ana Ruiz,normal,,2027-01-07,2026-12-11,2026-12-23,,Website Relaunch,Marketing,Company,bug,4h,1h,,https://app.clickup.com/t/3006
+3007,Fix header links,in progress,Ana Ruiz,normal,,2027-01-07,2026-12-11,2026-12-23,,Website Relaunch,Marketing,Company,bug,4h,1h,,https://app.clickup.com/t/3007
+3008,Audit image sizes,in progress,Maya Chen,normal,,2027-01-13,2026-12-12,2026-12-23,,,Marketing,,Bug,4h,1h,,https://app.clickup.com/t/3008
+3009,Migrate product data,in progress,Sara Kim,normal,,2027-01-14,2026-12-05,2026-12-22,,Website Relaunch,Marketing,Company,data,4h,6h,,https://app.clickup.com/t/3009
+3010,Close vendor account,closed,Maya Chen,normal,,2027-02-01,2026-12-01,2026-12-20,2026-12-20,Website Relaunch,Marketing,Company,ops,3h,0h,,https://app.clickup.com/t/3010
+3011,Patch payment webhook,in progress,Tom Reed,urgent,,2027-01-02,2026-12-01,2026-12-10,,Website Relaunch,Marketing,Company,payments,4h,1h,,https://app.clickup.com/t/3011
+3012,Draft hiring plan,to do,Ana Ruiz,normal,,2027-01-16,2026-12-10,2026-12-22,,Website Relaunch,Marketing,Company,hiring,,2h,,https://app.clickup.com/t/3012
